@@ -57,4 +57,12 @@ kotlin {
             implementation(libs.kotlin.test)
         }
     }
+
+    sqldelight {
+        databases {
+            create("AppDatabase") {
+                packageName.set("com.example.spacetutorial.cache")
+            }
+        }
+    }
 }
