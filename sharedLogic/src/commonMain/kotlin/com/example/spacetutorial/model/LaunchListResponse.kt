@@ -1,4 +1,4 @@
-package com.example.spacetutorial.data.entity
+package com.example.spacetutorial.model
 
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.toLocalDateTime
