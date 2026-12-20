@@ -11,11 +11,12 @@ import kotlinx.coroutines.launch
 class RocketLaunchViewModel(
     private val sdk: SpaceSDK
 ): ViewModel() {
+    private val _state: MutableState<RocketLaunchScreenState> = mutableStateOf(RocketLaunchScreenState())
+    val state: State<RocketLaunchScreenState> = _state
+
     init {
         loadLaunches()
     }
-    private val _state: MutableState<RocketLaunchScreenState> = mutableStateOf(RocketLaunchScreenState())
-    val state: State<RocketLaunchScreenState> = _state
 
     fun loadLaunches() {
         viewModelScope.launch {
