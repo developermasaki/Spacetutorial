@@ -16,6 +16,7 @@ dependencies {
     implementation(libs.androidx.activity.compose)
 
     implementation(libs.compose.uiToolingPreview)
+    implementation(libs.koin.androidx.compose)
     debugImplementation(libs.compose.uiTooling)
 }
 
